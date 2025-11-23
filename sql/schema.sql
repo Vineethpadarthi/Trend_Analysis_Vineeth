@@ -1,0 +1,27 @@
+
+CREATE TABLE IF NOT EXISTS shipments (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  port_code TEXT,
+  date_of_shipment DATE,
+  iec TEXT,
+  hsn_code TEXT,
+  hsn_description TEXT,
+  goods_description TEXT,
+  quantity NUMERIC,
+  unit TEXT,
+  unit_price_inr NUMERIC,
+  total_value_inr NUMERIC,
+  duty_paid_inr NUMERIC,
+  supplier_name TEXT,
+  supplier_address TEXT,
+  grand_total_inr NUMERIC,
+  landed_cost_per_unit_inr NUMERIC,
+  category TEXT,
+  sub_category TEXT,
+  model_name TEXT,
+  model_number TEXT,
+  capacity TEXT,
+  material_type TEXT,
+  embedded_qty NUMERIC,
+  unit_price_usd NUMERIC
+);

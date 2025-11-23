@@ -1,0 +1,9 @@
+pandas
+numpy
+sqlalchemy
+openpyxl
+python-dateutil
+rapidfuzz
+spacy
+scipy
+pytest
